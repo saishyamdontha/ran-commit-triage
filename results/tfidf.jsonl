@@ -1,0 +1,270 @@
+{"hash": "17fe5023692969f871962398ad38d1e17b922610", "subject": "CI: Update CUBB to 26-1 on GH1", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "9163c8b2bd74871f55b3d44910c5dcdaf8ebc543", "subject": "Paging (MAC): skip HARQ fields for P-RNTI DL DCI preparation", "gold": "MAC", "pred": "MAC"}
+{"hash": "f9176b483a1c3c1e2780e78613f81d6b24802feb", "subject": "nFAPI: Add SRS TOAs from multiple antennas as vendor extension in nFAPI", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "3d18db4f51b73bb5fa7972352eefc47ae1fb2f7f", "subject": "CI: enable SRS for metanoia cobra FR1", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "c36e9881910e849ae2440c8ffe7d8e8da4f06c8c", "subject": "fix(nr-ru): time stats in bounded struct", "gold": "PHY", "pred": "PHY"}
+{"hash": "ef505b55d7bdfa05aa17b4ff81809ff2be236057", "subject": "fix (RRC): include NR ASN constants in DU SIB builder", "gold": "RRC", "pred": "RRC"}
+{"hash": "acab17395070f72f054297ebb6103570e0ee51b7", "subject": "RLC data req: Use API to fill multiple RLC PDUs at gNB", "gold": "MAC", "pred": "RLC/PDCP/SDAP"}
+{"hash": "0079c4613e4301994e9688ca192a92a2219d5f2d", "subject": "CI: change frequency for phytests with USRP N310", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "b24052d2dc1cf891cfd647095251e31a5eddbc0c", "subject": "rfsimulator: remove static variable last_TS from function rxAddInput()", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "80cfd087e6be2072379749de75e377a7f3733262", "subject": "Modify the RAN tag for xran F release support", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "9a248b441109ba44c1b3d1ebea502f0ea53f74f6", "subject": "Move rrc_eNB_GTPV1U.c from GTP to LTE RRC module in cmake", "gold": "CI/build", "pred": "Interfaces"}
+{"hash": "42f18f03cecab6eaf05daee8c5c724d2e3ba983f", "subject": "nrUE: NAS stops the process only when all its UEs terminated", "gold": "NAS", "pred": "NAS"}
+{"hash": "9c3c65f5c943575ada45e3b4809912678854e00b", "subject": "check presence of optional nonCriticalExtension before handling (issue #1026)", "gold": "RRC", "pred": "Interfaces"}
+{"hash": "b35a9bb7ef6ba1a4ac7084033a6403ba5fbfc899", "subject": "Increase priority of VNF thread, correct name", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "1bbcc92d90c88914057d648d59c3b3d85f09ece7", "subject": "NAS 5GMM: return int from decode_registration_accept()", "gold": "NAS", "pred": "NAS"}
+{"hash": "3247c2933f5e1eba18bb4e4f9ad6f6909c92cfec", "subject": "Rework WLS VNF to be able to start before the PNF", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "3d9a3c9c1175f9efd2d174868b2dd097593c95ca", "subject": "Demote log: is not informative", "gold": "FAPI", "pred": "PHY"}
+{"hash": "ebd5fc9a5f8eaab097d976202b1ddc6fc8046580", "subject": "NR UE: fix UECapabilityInformation encoding buffer size in UL-DCCH message", "gold": "RRC", "pred": "PHY"}
+{"hash": "323c3bee10ab28e79a650780393a88e080e8d56f", "subject": "fix(mac): properly terminate MAC thread", "gold": "MAC", "pred": "MAC"}
+{"hash": "ad6d7a222038c227c34d17613f913517d3e319e5", "subject": "RHEL compilation", "gold": "RF drivers", "pred": "RRC"}
+{"hash": "e6d8d6a07209e957629027deab6a263ff715e133", "subject": "Add tests for RRC radio bearers lib", "gold": "RRC", "pred": "RRC"}
+{"hash": "e96d7f9576225434af6d5e9031e2028423bed57d", "subject": "Add PDCP API getter and setter for PDCP count values in PDCP entity", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "c0baf0689e2cdabe7e9bc18d7d29764714519a09", "subject": "NR RRC: ignore SecurityModeComplete without SecurityModeCommand", "gold": "RRC", "pred": "RRC"}
+{"hash": "923cfc9cd2e7a7960639f3bb0da31eabc78b2837", "subject": "Finish dump procedure for UCI.indication message", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "b0f4660f92c9871e990e93b06ff1cc301ad11336", "subject": "TrafficFlowTemplate.h: size the packet filter array to the 4 bit count field", "gold": "NAS", "pred": "NAS"}
+{"hash": "f1b8d45bf9a7009a472b9674dc58e5d567dcad84", "subject": "fix (nas): call set_qfi before PDU session interface setup on Session Accept", "gold": "NAS", "pred": "NAS"}
+{"hash": "9331bf3ff5a9ffa1de0a40a512cf8b11978e0ea4", "subject": "halve short-block ML search via codeword antipodal simmetry", "gold": "PHY", "pred": "PHY"}
+{"hash": "ef7dc842e0bd4244ac5985444c48ee9817820303", "subject": "fapi/aerial: per-cell P7 routing and unified 0-based phy_id indexing", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "bbb6b3f7ad2f93a7a5f87db1eac9ad53448da634", "subject": "Add F1AP UE context release complete message enc/dec + test", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "28cff29178dd19aa5016571d25fbee2d5f6655dd", "subject": "Simplify TB_parameters, c, d, d_to_be_cleared", "gold": "PHY", "pred": "PHY"}
+{"hash": "8de2ab6ed69cdbbc0df4cb0f66b0a240fc03e0da", "subject": "rlc: advance receiver time in AM tests and benchmark", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "50db624fdea7c7360a30fd9c3b0b91e175216770", "subject": "fix(rfsim): fix connect-time deadlock when client connects before server transmits", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "bffc11b6e959ebd306b8da7bd661eb0718ae4077", "subject": "pdcp: avoid malloc() for each packet in UL path", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "ec24751adbf46ab651923c5cbef963e225063137", "subject": "Paging UE (MAC): harden DCI symbol parsing and configure P-RNTI in DCI PDU", "gold": "MAC", "pred": "MAC"}
+{"hash": "2cfff7520f19a0204b691234009b7484fa01c9e2", "subject": "Add NGAP encoding procedures of Uplink NRPPA Transport procedures", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "2b4eb2fb55b525735509811dc885c8190ca08be4", "subject": "nr rlc: discarding a packet when RX buffer is full is a warning", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "291357bc54ff6392a6ad71127ac48faa5d7f17b4", "subject": "nr_fapi_tx_data_request_test: allocate the request copies on the heap", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "b86ae96c66933d0415501b6f0805aed01c8f4667", "subject": "Merge f1u_dl_gtp_update and f1u_ul_gtp_update in f1u_gtp_update", "gold": "RRC", "pred": "PHY"}
+{"hash": "1c6acfbc201e4ccb457efb9e7f41708c1b832cee", "subject": "RRC Bugfix: Propagate DU association ID from PDCP to RRC via ITTI message header", "gold": "RLC/PDCP/SDAP", "pred": "RRC"}
+{"hash": "831e407298f0b6a84fd363717c64e9e412c3ecbe", "subject": "Remove outdated comment", "gold": "NAS", "pred": "MAC"}
+{"hash": "b8c44aaf2c12c8ddb05b6f8d1305374a44d9a412", "subject": "OAI UE bugfix: set is_srb flag to false for DRBs", "gold": "RRC", "pred": "RRC"}
+{"hash": "cd0051dea1f57a5857197902b0b99a0ac72bb3b6", "subject": "Split compute_ph_factor() function to save space", "gold": "MAC", "pred": "MAC"}
+{"hash": "f986f6843a519db394bbbbff45557f7e8596004f", "subject": "Fix non-SCTP socket communication for P5 messages between PNF and VNF.", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "81c6b934d5bf85d3bcfb4d69e9077a422c6e8698", "subject": "Add a CI python --merge option", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "ebbfc4778112b5ab2310c1f722bee5f73b042758", "subject": "NR-DC: handle SCG Failure Information", "gold": "RRC", "pred": "RRC"}
+{"hash": "37e29b4b970c136819154642550aa0a2e9fa5990", "subject": "gtp: send Error Indication on unknown inbound TEID", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "05cae6951d47273a6bb1b29b72f189daf2ce0094", "subject": "nas: use nas->UE_id in PDU session accept handlers", "gold": "NAS", "pred": "NAS"}
+{"hash": "051520368bf72036524ed7e1a7793aefa0c28817", "subject": "Set phy_id to 0 in NR (n)FAPI message handlers", "gold": "FAPI", "pred": "RRC"}
+{"hash": "6c8a3796ae56909e4d753a2caf9b84f69a2de5e6", "subject": "nas security: Implement reusable procedures for Security Mode Command handling", "gold": "NAS", "pred": "MAC"}
+{"hash": "d11e4e4aaefe653df7dbaedb7649db6f375378ef", "subject": "Split vnf.c into common, LTE and NR implementations", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "0a796ebb6cbd55d18dbc57f96860ad43706e67d6", "subject": "Fix ERROR.indication unpack function", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "9b9d499fc2d6f84e57d3de235c4bb1ba8c118efe", "subject": "NAS 5GMM: bound Service Accept and Service Reject IEs by the message", "gold": "NAS", "pred": "NAS"}
+{"hash": "67720cf98209ae50d6b7f28119825795815a391d", "subject": "wrapping on rxdataF must use the right begining of the buffer, else it doesnt wrap at the right edge", "gold": "PHY", "pred": "PHY"}
+{"hash": "405d12293735db582c20b08ac306435a7c556d32", "subject": "GTP: check that packets are not larger than max UDP size", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "de8d0991ec290b537b1d515808d62edaa48c837b", "subject": "Remove services to be undeployed from XML files", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "0b8fb49a38015e9d3f7cdd457cac3ab15b72775e", "subject": "Refactor (MAC): extract CellGroupConfig encoding into shared function", "gold": "MAC", "pred": "MAC"}
+{"hash": "5c3c374c1bc9b8b69a9085cb9a032b4d12094163", "subject": "Add implementation to trigger BWP switch from external source", "gold": "MAC", "pred": "MAC"}
+{"hash": "db5aae7551ddc7290f467664089098900a27fe3f", "subject": "CI: Adjustments in RAN-SA-FHI72-4x4-CN5G configs", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "43c733dc8934f060490f77dd756169d2387f415f", "subject": "Prevent pulling TLV tag and length over end of the buffer.", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "6cb51988b17cf00040eaeae70158d189a92a0430", "subject": "Paging UE (NAS): clear Service Request pending state when SR ends", "gold": "NAS", "pred": "NAS"}
+{"hash": "2db630e18756d2ed2cdff0fa6538926beaafd299", "subject": "Add UL-heavy Aerial config", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "7376c9545c08dbfeb776a3675f780a348d0ff2a3", "subject": "Refactor nr_sdap_qfi2drb_map", "gold": "RLC/PDCP/SDAP", "pred": "RRC"}
+{"hash": "48faffc131efcdf90e34cca0c81bbe4dbd1f7370", "subject": "dump_mac_stats(): avoid overflow", "gold": "MAC", "pred": "PHY"}
+{"hash": "bd70d344221c5653aa7830e38ea9eb3465f7e78c", "subject": "ci(docker): build fhi72 images with -Werror", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "f247a6cc2eeb2b3fc4169d88418a59b49a8a548e", "subject": "fix(RRC): add PCell to serving_cells in fallback path and refactor update logic", "gold": "RRC", "pred": "RRC"}
+{"hash": "aa5f43a0264099ed298914c78985375afe29c2b5", "subject": "fix(e1ap): guard against segfault on non-NG-RAN in bearer_context_setup_req", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "42bc0d4eb37ec0f95440f4f4187afc84c8942f85", "subject": "rfsimulator: update SIB19 contents every second for LEO channel simulations", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "efccad956ac2ae60f14c0a3241f452285a81c812", "subject": "add gtpu error packet parsing and display", "gold": "Interfaces", "pred": "PHY"}
+{"hash": "42a9f2f08fef426b8da326dca99793101927e2e8", "subject": "Enable multiple PDU Sessions in handover request logic", "gold": "RRC", "pred": "RRC"}
+{"hash": "83587d3fc13f97ee05fb4bed8d262cb74cfb13a5", "subject": "Create an accessor function for nr_ue_nas static variable", "gold": "NAS", "pred": "PHY"}
+{"hash": "8051b5d14a9ba279aaa42f149c4b1a333220970b", "subject": "remove a couple of unnecessary include", "gold": "PHY", "pred": "CI/build"}
+{"hash": "b94bdb8a78028993a9d335d9bb6c4d5a2de49dd6", "subject": "Remove unused function", "gold": "MAC", "pred": "PHY"}
+{"hash": "7982374f6a4428b32899da151af8f91cc2360dcd", "subject": "RRC/NGAP: add utility function to fill E1 QoS to setup list from NGAP", "gold": "RRC", "pred": "Interfaces"}
+{"hash": "fb7c7c6733c4b84a9335eb8f560537146e980205", "subject": "run_locally: correctly set finalStatus", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "296fb2bd7257853919577ca4dc9ecfe4ad634abf", "subject": "checking csi-rs resource mapping consistency to handle #1017", "gold": "RRC", "pred": "RRC"}
+{"hash": "81dbaf0aad7b544b6e77845fe2f63bb41ecf39e6", "subject": "Add comment on reestablishment in MAC-RRC DL handler", "gold": "MAC", "pred": "RRC"}
+{"hash": "12c6d8d3e46f5f07c5299977d123dfa8ba35c847", "subject": "fix (NAS UE): account for Service Request encoder length", "gold": "NAS", "pred": "NAS"}
+{"hash": "d3688ce345f6577c666ccbdba4d61956bdb1fea5", "subject": "fix(format): Fix formatting in vrtsim", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "0e84bdcf5d79652614ecd17b53482afc73f69f87", "subject": "channel_pipeline: FFT overlap-save method", "gold": "PHY", "pred": "PHY"}
+{"hash": "c2dbfd79d54d4f20f13ac4b41ff763b8f3dbed9c", "subject": "Reformat ethernet_lib.c with clang-format", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "70d23e43df436768b5e8d98a83713a063a67c89c", "subject": "Fetch sdap configuration from sdap-config and store in new struct sdap_config_t", "gold": "RLC/PDCP/SDAP", "pred": "RRC"}
+{"hash": "e676d0d2cced033c3708416058ed7f9c09b56847", "subject": "Relax NR_UE_CAPABILITY_SLOT_RX_TO_TX asserts", "gold": "MAC", "pred": "MAC"}
+{"hash": "143a2f87a7da5bce7f1106c0bd69a88a0757322d", "subject": "fix in ld condition in DMRS function", "gold": "MAC", "pred": "PHY"}
+{"hash": "e2c4033b577c1848a22d8f4ddee91ad64e18ca3a", "subject": "When a client connects, we need to start the send/receive loop but the first reception is void data", "gold": "RF drivers", "pred": "RRC"}
+{"hash": "ca995c29be8b5fe17521fbc753614d96f5a829c3", "subject": "nr-ue: cover optional bitmap decoding in NAS service messages", "gold": "NAS", "pred": "NAS"}
+{"hash": "b93a1c3bca4154edea702a017456ad954453e105", "subject": "nfapi: assemble all octets in pullx32()", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "5a30abc29e4808930dbacb0c0c24b5e80a1555ef", "subject": "Finish dump procedure for PARAM.response message", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "4ccabbf910687c09e62b76c89dbb945d915d08be", "subject": "Fix ldpc_segment init() prototype", "gold": "PHY", "pred": "PHY"}
+{"hash": "a988504e6ee5254a2dc40d9fdce46044314a2e89", "subject": "keep the old UE in reestablishment instead of populating the new UE", "gold": "MAC", "pred": "MAC"}
+{"hash": "1de706528f478fa83532166c8e5dd54ec9c7b01f", "subject": "fix(phy): prevent division by zero in nr_csi_rs_pmi_estimation", "gold": "PHY", "pred": "PHY"}
+{"hash": "ec8efe1b7efe67b328d34874b9806d9d03260a08", "subject": "Unify physim test definition", "gold": "PHY", "pred": "CI/build"}
+{"hash": "8d2a5c6fd607ee6c4d6b7133e78e4edf6c04e856", "subject": "First slot indication makes no sense: tx thread should trigger", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "8a6f1a6775e758db49aa22fc9f380b68212801d1", "subject": "fix (NAS UE): harden Service Request decode length checks", "gold": "NAS", "pred": "NAS"}
+{"hash": "1ae7ede0e0229cec8eed97b7b7e408a8021aadb8", "subject": "ci: Adjust timing thresholds in RAN-PhySim-GraceHopper-5G", "gold": "PHY", "pred": "CI/build"}
+{"hash": "5b9d4550bac5ed61dec0b8f32d36b142ac1dc1ff", "subject": "Remove unused defines", "gold": "PHY", "pred": "RRC"}
+{"hash": "3893d5c8ef3396858a11242f1b2e899ad30cdfa9", "subject": "CI: harmonize test case identifier", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "718e3087e86da8507194a1622deb8f9d517172c9", "subject": "Various minor fixes", "gold": "CI/build", "pred": "PHY"}
+{"hash": "81186a4db4f90d11bc1e417baacafb4f8dfd7efb", "subject": "minor: fix nr rlc test make-based compilation", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "be9fc79f77dc686c5f35507204e96879ca8a0704", "subject": "harmonize build_oai -c/-C", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "c587aab6b6933dab2750122ef3c8c4f2fbef69b2", "subject": "RFsim: Fix freeing packets in case of non-negative channel offset", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "69814e2c43f7dfe279ba8f07398c23813de4dd5e", "subject": "nrLDPC_coding_cuda: add the missing Zc=240 encoder kernel to the build", "gold": "PHY", "pred": "CI/build"}
+{"hash": "1edb0a09bb9a8565d7e75b5cddb40b313388b316", "subject": "fix (sdap): select RX/TX SDAP headers on per-DRB RRC role", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "d59a0a1a37435445fddd35cf5db57d73e12107a4", "subject": "fix (NAS UE): decode FGC NAS container length as 16-bit IE", "gold": "NAS", "pred": "NAS"}
+{"hash": "607f9c0f33bca1a5375aaba090ad5dc3c5f2abf5", "subject": "fix (NAS UE): add Service Request NAS container with PDU status and align security and KgNB sync", "gold": "NAS", "pred": "NAS"}
+{"hash": "51c773f4113680bcbcd390aa45ab87acce150c0f", "subject": "CI (n2-ho): ping ext-DN from NR-UE before ext-DN toward UE", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "1e39f20d872f1489198280643f21379bbbe410f2", "subject": "Make GTP compile on its own, without LTE", "gold": "Interfaces", "pred": "RRC"}
+{"hash": "b5afda2cabf466f8f9ad3ee3f2bd04c2168648db", "subject": "feat(rfsim): Rewrite beamforming implementation", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "5f1db76fb48b15eb77a8477fd2217cbe5d2b1077", "subject": "sdap: add nr_sdap_tun_stop_reader, drop stop_thread", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "835c80b39d830bd0e13a8048a890827ddce09a20", "subject": "SDAP: fix PDU session ID range validation logic", "gold": "RLC/PDCP/SDAP", "pred": "NAS"}
+{"hash": "0dd1243e6eae345de761ebfb3bad38467b8fce80", "subject": "L1 gNB type0 PDSCH", "gold": "PHY", "pred": "PHY"}
+{"hash": "3e56a39ad9c0e8080b42f819b93ce0d55155ce51", "subject": "Add neighbour cell stats", "gold": "RRC", "pred": "CI/build"}
+{"hash": "d2c191b0eaaf7c906f5297dedc47314aaf81e4c3", "subject": "Add two LOG_Ds to debug PUSCH allocations", "gold": "PHY", "pred": "MAC"}
+{"hash": "b62b32f2b73e4e5b9dad674a4c56e5335cb53561", "subject": "[FHI72] Rename `oran_fh_if4p5_south_out()`/`oran_fh_if4p5_ctrl()`", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "9d83446bd097c5d9357ed26a2d57395aaa41cbfe", "subject": "nas: fix Service Request service type / ngKSI bits order", "gold": "NAS", "pred": "NAS"}
+{"hash": "6c1a01264935c4f7fb6a0e86d803a034faf17faa", "subject": "vrtsim: configurable unix-socket wait and quieter taps logging", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "3e515d9c9c2de1b5e0aef115944e92779b1fd6f2", "subject": "Tests: add SIB2/SIB3/SIB4 ASN.1 round-trip coverage", "gold": "RRC", "pred": "CI/build"}
+{"hash": "d25a53632cafa2ad76ad1615967e6013de3e2fcf", "subject": "nrUE: include NTN Koffset in aperiodic SRS scheduling", "gold": "MAC", "pred": "MAC"}
+{"hash": "52b1c7a572a4059135da5661ec6792fd10616c19", "subject": "nr_sl: use sidelink SDAP roles for unicast data", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "c957e116820723532473002657271b9f4f720a0a", "subject": "Change last_idx type to int16 to properly avoid unpacking if the tlv length is 0", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "5e0307d8452761082a0ef93b5828e1535c688a05", "subject": "Refactor code, add inter-freq neighbors, avoid mem leak", "gold": "RRC", "pred": "RRC"}
+{"hash": "6eceaacb731a79d0464f59400aad834e2a8a578d", "subject": "Add NGAP decoding procedures of Downlink NRPPA Transport procedures", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "c31f05893d1a94f8ad78798cbcf4637344436048", "subject": "nrUE NAS: handle the Configuration Update Command", "gold": "NAS", "pred": "NAS"}
+{"hash": "5690aa0fe3700f5ca1e0a0dae14ccfbb51799da9", "subject": "first_half index correction in PRS channel estimation while copying memory", "gold": "PHY", "pred": "PHY"}
+{"hash": "9140b36a2d9fefd990c4e19a911d77acaedb6eae", "subject": "Refactor gtpv1u_bearer_t and use internally", "gold": "Interfaces", "pred": "RRC"}
+{"hash": "db3a2b42cd4301d7be1c67739b2a43bacead9320", "subject": "fix (NAS UE): account for proper 5G-S-TMSI size in Service Request builder", "gold": "NAS", "pred": "NAS"}
+{"hash": "548d6ec3a1fb2fd1cc2117b73a985d766ade55ad", "subject": "include BWP info in sched_pdsch and use also for RA and BCH", "gold": "MAC", "pred": "MAC"}
+{"hash": "6935920586905ea85fed101e2e1c2f1046cbb1f2", "subject": "rfsim: restore integer accumulation at unity gain", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "3e65d75f833e7abebae37a093162405678fb7bd7", "subject": "UE sends the measurement report for event A2", "gold": "RRC", "pred": "MAC"}
+{"hash": "37cc9fc9bb731d2720df1814b893a9d62075ace7", "subject": "fix(fapi): Reduce log output after error.indication", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "47ba5d3ca5a3ae087dda391e157a3d40b64e3c56", "subject": "Acceleration of channel convolution and noise generation", "gold": "PHY", "pred": "PHY"}
+{"hash": "bc9c59f186c19c9888cdf71790be0151515cde1f", "subject": "Add NGAP RAN Status Transfer enc/dec and handlers (UL and DL)", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "6556c8869427b4bfa325135fa91a97e369c9e654", "subject": "nr rlc: tolerate bogus data", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "3c6644134cbc2d32fd948ff6899a5c01d0539d89", "subject": "Use VERSION_* binary test for checking the xran library E release", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "7b42a65ac7c5f29711f3bc29a2856cc53dcc0a20", "subject": "Refactor new_nr_sdap_entity to use sdap_config_t and always update mapping rules", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "d394738d08e2604982b8c8797f2b7b58694c12e8", "subject": "ci: add HIP pipeline to Container-Parent and doc", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "d3205ea09a451e98e52307905fab689072932220", "subject": "Finish dump procedure for CONFIG.response message", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "f34ecdd021e76047139a8ba7f6da690e11ad9cfa", "subject": "sdap: validate gNB UL RX QFI via qfi2drb_map and receiving DRB", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "4233b89530bafd8f712371f6e99f02c1ceb80ee0", "subject": "Handle MIMO mode", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "f76e530f907ea0357a05105b7c817b146dded420", "subject": "Prevent the PNF from sending P7 messages after sending a STOP.indication", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "719ae673a367555ea1e8b512cd74381df6988a85", "subject": "move nr_rrc_ue_process_RadioBearerConfig before its usage", "gold": "RRC", "pred": "PHY"}
+{"hash": "80b5d4ef228316196078e424b80d4d5f461536fd", "subject": "Make functions static, reformat, use logging module", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "7d5e20fd03ec7e21cf2d80e34413a1a05c66b981", "subject": "gtpu: cleanup unused newGtpuDeleteTunnels()", "gold": "Interfaces", "pred": "PHY"}
+{"hash": "52af5e5642f180bb879a2a90b31613c6f00657eb", "subject": "preventing UE to schedule SR on PUCCH in the same slot when MSG4 ACK is sent", "gold": "MAC", "pred": "MAC"}
+{"hash": "30e38ee361ff413a92d38303f5006050e158cdd5", "subject": "F1AP lib: reject a malformed Latest RRC Version Enhanced", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "5c6aa46b03e3ddc71085ff88ee103db9099898e5", "subject": "Add F1AP UE context modification response message enc/dec + tes", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "80fb09ba218a46de08f5463886795b6cd1f66e0c", "subject": "Build BladeRF strictly from source. To avoid version mismatch between built Docker image and BladeRF FW.", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "990fc9c55ad346baac1019018ca66c2a434e141b", "subject": "Fix potential out-of-bound write", "gold": "NAS", "pred": "PHY"}
+{"hash": "a1ff8dbc47115df7e014c38cdf64ebdfe228b519", "subject": "feat(ci): use all-in-one XML mode for Python CI", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "78feea10bb1022fb70fa13d5550a456c1979d2aa", "subject": "Add function to deep copy pdusession_t struct", "gold": "RRC", "pred": "RRC"}
+{"hash": "17d1e5674ceee26228c94e38892c8500415c2b43", "subject": "reduce max buffer status size", "gold": "RLC/PDCP/SDAP", "pred": "PHY"}
+{"hash": "53095c72391e28216d355d06ef08f4f3630c9241", "subject": "Remove unnecessary header function declaration", "gold": "RLC/PDCP/SDAP", "pred": "FAPI"}
+{"hash": "1b81c4b09ca98b3b7216a9f603a47376252ce1af", "subject": "RLC only needs headers for logging", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "25cd85fa68081b803896776eec4e58db336ab1a7", "subject": "gNB: apply new NR_CellGroupConfig when reconfiguration is complete", "gold": "MAC", "pred": "MAC"}
+{"hash": "169de8cdca7c290b1bcc18869922669051b55518", "subject": "remove unnecessary input in get_cce_index", "gold": "MAC", "pred": "PHY"}
+{"hash": "a6ccdd1340ae439fe04a7f679f77cc6c36105535", "subject": "NR UE: fix pdcch llr_size calculation in nr_rx_pdcch()", "gold": "PHY", "pred": "MAC"}
+{"hash": "a0974f7c730ea1878b4f317669fd9b3017f99882", "subject": "nr pdcp security: add a 'decipher' API function", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "510814a79a02b1b6db639c8fb9d646c32aa203a5", "subject": "Remove unused struct member", "gold": "Interfaces", "pred": "PHY"}
+{"hash": "381611f552127188078e3b193b09c8edbd8409b8", "subject": "check presence of sdap_Config in cnAssociation before using the parameter", "gold": "RRC", "pred": "MAC"}
+{"hash": "7f3dd7b6321cd3e940168fb10aaf4a62033408eb", "subject": "MAC: return CellGroupConfig on bearer any change", "gold": "MAC", "pred": "RRC"}
+{"hash": "5e379e41db51afacb267f048112a0110610709a7", "subject": "Add statistics for CQI and MCS distribution", "gold": "MAC", "pred": "PHY"}
+{"hash": "0abc46b708cc705478a294ec6eea1ed44e0785cd", "subject": "NAS: refactor Identity Request handler and enforce spec-compliant security checks", "gold": "NAS", "pred": "NAS"}
+{"hash": "3f4b72df67724a85bfc577f161585df4b9a9194e", "subject": "Handle duplicate PDU sessions in NGAP InitialContextSetup", "gold": "RRC", "pred": "RRC"}
+{"hash": "d8c7123a8a6afb3cf2f163a446e0a0c177f9f021", "subject": "preventing segfault in DLInformationTransfer at RRC UE", "gold": "RRC", "pred": "RRC"}
+{"hash": "7553a706cd93bd05ef1a448b2903e49543f4da34", "subject": "ngap: encode and send PDU Session Resource Notify", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "d18830f359cb8bdfd96ad47db5a75b09fd845d52", "subject": "Enable PDCP re-establishment for SRB1/SRB2 based on bitmap in createSRBlist", "gold": "RRC", "pred": "RRC"}
+{"hash": "773a0015629113db6d524f37cf4a33db90925cd4", "subject": "xnap: avoid misaligned access to transport layer address buffers", "gold": "Interfaces", "pred": "PHY"}
+{"hash": "2b378a058ec426722e5fb41eafa0e55f2cca4f75", "subject": "[FHI72] Wait for xran init before exiting `oran_fhi72_init()`", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "4ea0c15ae7cab5c182f81ee5102b215f599e625c", "subject": "Consume the Aerial SRS report TLV offset when unpacking", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "d1a03c993c904e59b96369d9255f8c3677b80fd2", "subject": "Reformat gtp_itf.cpp", "gold": "Interfaces", "pred": "PHY"}
+{"hash": "42fd19dc5c21e6e277441ad543621f1c53775e3b", "subject": "Bugfix: Abort processing on PDU session establishment accept decode failure", "gold": "NAS", "pred": "NAS"}
+{"hash": "4f8feaf513f3a2dd3b09db2456f06d4b24c7791b", "subject": "RRC: update RNTI after N2 HO acknowledge", "gold": "RRC", "pred": "RRC"}
+{"hash": "c4b94cff4badd26bdae83815850482ad9f2569e4", "subject": "Change trx_write_func to add beams definition over multiple tx antennas per beam", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "319f5961a142b40e4a02745503452ca1181c9de1", "subject": "bugfix: read msg_type only after deciphering", "gold": "NAS", "pred": "MAC"}
+{"hash": "ae3799d4ed4b497aa9d4fa04e2438363c9c7ad2d", "subject": "Remove unused parameters", "gold": "CI/build", "pred": "PHY"}
+{"hash": "b3aef2ccc69ac88f2ecb2ee4f888df3b85de1d4d", "subject": "harmonize update_cellGroupConfig functions", "gold": "MAC", "pred": "RRC"}
+{"hash": "46d4659706984ab52ae9db86793a1861d310a50f", "subject": "Add missing packing for CONFIG.request parameter BetaPSS", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "f55569af83e7edbdec08ebadc2dce0113c8a3331", "subject": "Remove SRS noise estimation code", "gold": "PHY", "pred": "PHY"}
+{"hash": "245535d174c84e76f71e4b2b6ffa47d354f94813", "subject": "ldpc: handle rate-matched blocks shorter than the filler offset", "gold": "PHY", "pred": "PHY"}
+{"hash": "fb60743b26da511762bcd7be1e985a2e9b361649", "subject": "remove unused defines in nfapi_nr_interface_scf", "gold": "FAPI", "pred": "RRC"}
+{"hash": "cf10a14a048f7a8a22a3a4929384258d83afb330", "subject": "Introduce release_nr_ue_inst(), use void* in delete_nr_ue_data()", "gold": "MAC", "pred": "RRC"}
+{"hash": "5016fc75c6a729596c50d279766213a37e4b1a4a", "subject": "Finish dump procedure for CONFIG.request message", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "f5239f49b09e4d5d0f15dc472958c7c7a8d5ee46", "subject": "PDCP: Increase upper DRB ID limit", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "038a2dac4f5259e7d3bfb76e62aaf45e4eb99ad0", "subject": "NGAP: do not abort on unknown initiating procedure code", "gold": "Interfaces", "pred": "MAC"}
+{"hash": "c6fd635017bfb550fecfe28f527d07cb8c32f609", "subject": "aerial: simulate per-cell SLOT.indication for all configured cells", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "ae33e918d31f071ecf87f5911103ade203e940e9", "subject": "nas: restart idle TUN listeners after Service Reject", "gold": "NAS", "pred": "NAS"}
+{"hash": "3a8c016b0e6c7fcabce735b60f69468b90ab25bc", "subject": "F1AP lib: check list item IE ID and type before decoding", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "57a17146b69067da727338b59409106936d12655", "subject": "NR UE MAC: fix BSR trigger and SR lifecycle", "gold": "MAC", "pred": "MAC"}
+{"hash": "7032e8be5157067d7d3bf634cebafd9df00f78e9", "subject": "sdap: add nr_sdap_tun_start_reader", "gold": "RLC/PDCP/SDAP", "pred": "CI/build"}
+{"hash": "016ab2cfb385b3a1f5a7cce3be173f3f9ff94a35", "subject": "fix: tracking CSI-RS measurement bitmap", "gold": "PHY", "pred": "PHY"}
+{"hash": "332b2644e445eaaa59787e690a6207fd84019775", "subject": "Fix memory leak in cg_config_info_from_ue_cap_file()", "gold": "RRC", "pred": "RRC"}
+{"hash": "d21771c5e6886d321a6e7898638ba958071b1a6b", "subject": "nr_rlc UM: do not drop SDU when segment header does not fit", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "17b9576510a65e53360aea2fb524f5968576caa2", "subject": "Phase compensation in symbol processing", "gold": "PHY", "pred": "PHY"}
+{"hash": "9da35272e54038dcd090e7532dd293ffc4bdc028", "subject": "nrPolar: use 128-bit vectors in the decoder without AVX2", "gold": "PHY", "pred": "PHY"}
+{"hash": "bd8f7733b044c80300fe53b86548781a55ec522d", "subject": "XNAP: add optional IEs to RAN Paging and Retrieve UE Context Failure", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "1ee2298a88d58a69d910005e1fbe960386d10306", "subject": "remove unnecessary declaration of nr_rrc_manage_rlc_bearers", "gold": "RRC", "pred": "RRC"}
+{"hash": "e87bb19c757ac1de5fcff392715d8650612fc746", "subject": "nr-ue: decode Service Reject and exit after a rejection", "gold": "NAS", "pred": "NAS"}
+{"hash": "c0cf819d2629c210677ba76ba8c9da1a70ca6d7b", "subject": "Avoid clearing FAPI PDUs in VNF thread", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "e2ae561eaa624be1ee971c85ae002b17b06529cd", "subject": "NR UE MAC: send Short BSR when grant can't hold the Long BSR", "gold": "MAC", "pred": "MAC"}
+{"hash": "467015e005c3a469450dbb2bf9e7e5e7b8885535", "subject": "XNAP: add encode/decode and unit test for Xn Setup Response", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "5c52f6dc23f7e25e9a048e7a240f45c8041d51b2", "subject": "fix(RLC): Count dropped DL SDUs by the RLC", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "302c1c045096ff94105ed9357f2c00a70b49098e", "subject": "CU-UP: refactor DRB to be setup logic (E1 bearer context) into reusable helper functions", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "1b21f68ecf2b62cd16b225cdb44c0784bc872269", "subject": "Improve LOGs to better handle RA 2-Step", "gold": "MAC", "pred": "MAC"}
+{"hash": "e8f2326bfd033f5eb29b3e4862d8dcce6469773e", "subject": "Create Xn instance and RB tree for Xn peers, handling XNAP tasks for Xn registration, peer dialing - Create and get Xn instance functions - Add type definitions - Handling the XNAP tasks     - XNAP_REGISTER_GNB_REQ: create the Xn instance, bind a local SCTP       listener, and dial every configured candidate gNB     - SCTP_INIT_MSG     - Add message type definitions and header includes", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "d6c732107714369fca08bfad1cb00decfe668fd4", "subject": "Implement removal of endpoint", "gold": "Interfaces", "pred": "CI/build"}
+{"hash": "a2625163e6b0af38c6f8aab28b0b1012dd03945a", "subject": "drop rach_ConfigDedicated once reconfiguration with sync related RA is completed at UE", "gold": "MAC", "pred": "MAC"}
+{"hash": "63c550802a8752bbe65be37364063dcb71b30c53", "subject": "CI: Make target repo configurable in RAN-Local-Repo-Push", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "c0f6e7025949c0b5ec61597bcfbe74d4194191f7", "subject": "for placeholder bit Y (1 HARQ bit) we need to use the scrambled bit, not the original one", "gold": "PHY", "pred": "RRC"}
+{"hash": "ca315902822f89ccc8bcbf39e52cebcc6c9bddf1", "subject": "Fix clang warning: unused parameters in ngap_gNB_handlers.c", "gold": "Interfaces", "pred": "PHY"}
+{"hash": "34e072823dfa4bf2cf9efafc91a0675029a82917", "subject": "CI: Unify PhySim build/deploy actions and select script from XML", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "3e8354727e03c3d8fce493732899943ca6630c3c", "subject": "Remove redundant NULL checks for handover encoder functions", "gold": "Interfaces", "pred": "RRC"}
+{"hash": "79448178cba646a5d0813a6491f8c87dd62340ac", "subject": "Remove \"command_fail\" option from Custom_Command/Custom_Script", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "d79f2d33dcad02125ead746562297af07838e3d9", "subject": "Avoid unaligned access in ETHERNET lib", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "433d5c109947a218f41cca2c587d0c1aabfd6313", "subject": "CI: update XML and yaml files for 10 UEs/process RFSim test", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "6ff098e0bd56653759df060c81e812eb9fa341c9", "subject": "Add Aerial-specific ERROR.indication codes", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "0ad393f28e9ef1f6864896314da07c8ed6aa2ec8", "subject": "Update yang models to the O-RAN.WG4.MP-YANGs-R004-v16.01", "gold": "RF drivers", "pred": "CI/build"}
+{"hash": "9db3cb9ff935dd40c5b72ccf23545755556dec1b", "subject": "fix(mac, nr_ue): ignore configured DMRS additional position for DCI 0-0", "gold": "MAC", "pred": "MAC"}
+{"hash": "b0ab5e8795a53c39cba72c1ed68a59fc953b9756", "subject": "ci: Ensure DockerHub push failure doesn't halt pipeline", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "bae1de16d6a4019c7f8e79db52c01c7397eca9a1", "subject": "Refactor SDAP UL: QoS flow to DRB Mapping configuration and end-marker control PDU mapping", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "257ac030438b2146f37c1c7ad9bdbc424995633b", "subject": "ci: HTML module: remove use of class member htmlFile", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "c4048f2c02d80fcae5662a0b65ea25fea6af4ea9", "subject": "Add support to get NG setup info from NGAP that is required for Xn setup request - Add new message type for amf region info - Update the existing ngap_register_gnb_cnf message type with the following     - gNB id, tac, plmn, amf region info - Fill the info and send the message from NGAP to GNB_APP with a helper", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "2c369a8299620f1d2f9371ebdd5d1bfb905777c8", "subject": "Handle reportAmount and reportInterval in reportConfigNR", "gold": "RRC", "pred": "RRC"}
+{"hash": "b875f855c78e7d40639911ab1900b6ceb07ebb3f", "subject": "fix(nr_dlsch): symbol offset calculation", "gold": "PHY", "pred": "PHY"}
+{"hash": "514e8f0b2ed4874518336927ca592b5ded29c8eb", "subject": "bugfix: Use transform_precoding correctly in the UE", "gold": "MAC", "pred": "RRC"}
+{"hash": "9b71f1d3241389a61c2ffab2401b8479589ee449", "subject": "Separate VNF socket send functions into separate socket library", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "275afe7d1698817e6e2177ca554e664c42339faa", "subject": "[M-plane] Set variable PRACH offset for Benetel RU", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "1d235ce6fa72aa245bd76c895af39a85976d7c2e", "subject": "modify the default imscope docking layout from imgui.ini", "gold": "PHY", "pred": "PHY"}
+{"hash": "e991f26ff1575427b45edfb5487926efb492ea68", "subject": "Factor out NSSAI, to be used in other messages lates", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "299ce4a9bd247984df5fe578eaa92d264bb86002", "subject": "Add enc/dec lib for NAS Authentication Reject and unit test", "gold": "NAS", "pred": "NAS"}
+{"hash": "c2d9fb358959776397a5dfa719d1200e845aef97", "subject": "Add MeasGap Configuration in Radio config", "gold": "MAC", "pred": "MAC"}
+{"hash": "60535aae9922790008e60a683166078185e2a8fd", "subject": "Use get_RRCReconfiguration_params in rrc_gNB_generate_dedicatedRRCReconfiguration", "gold": "RRC", "pred": "Interfaces"}
+{"hash": "a30307ebc650b2b7a66b70c3b9d322fced515427", "subject": "Revert \"[FHI72] Do not assert when PRACH nRxPkt > 1\"", "gold": "RF drivers", "pred": "MAC"}
+{"hash": "6bac3ed235c1659d7a89603f70f559d5c30c137a", "subject": "fix(vrtsim): clang-format vrtsim.c", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "5fdec24b52b7abf34bcc91b70301b79401ec4f7a", "subject": "Delete unused or useless code", "gold": "RF drivers", "pred": "MAC"}
+{"hash": "38557656fa15c9f6ff5f1dab99f5c15e41ba68c9", "subject": "Suppress unused argument warnings in NR nfapi files", "gold": "FAPI", "pred": "CI/build"}
+{"hash": "56584aea44882285996d1499a0d8f6b10e0eaf78", "subject": "gnb,phy: process symbols in parallel with PTRS", "gold": "PHY", "pred": "PHY"}
+{"hash": "e1fc1c38dbbac3bf2a0945db83fb5445f7697690", "subject": "Use cp_pdusession in trigger_bearer_setup", "gold": "RRC", "pred": "Interfaces"}
+{"hash": "be1150a82a3c7c006ac0f9a57a9d1d802963869a", "subject": "Update IP addresses for NG-AMF and NG-U interfaces in Aerial config files to match GH1\u2019s new assigned IP", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "c70e3360114594cc646e1d941ebac21a15d61a04", "subject": "nr rlc: speedup RX path of RLC AM", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "823340a2e23c5439c564de5417670b8fd9923e64", "subject": "Refactor handling of DL/UL SDAP header in the SDAP entity", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "1adcab1bec21a74c606a7d6485997ff303b435ab", "subject": "nr-ue: pass the remaining Authentication Reject body length", "gold": "NAS", "pred": "NAS"}
+{"hash": "8481bd3eaa676ade0cc37082729a6cf5ffe07f92", "subject": "Don't require all code blocks to decode in the same HARQ round", "gold": "PHY", "pred": "PHY"}
+{"hash": "5c16fc6189b3669c8b409d3c4a99ec42d8bd671c", "subject": "Fix Python \"invalid escape sequence\" warnings", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "af580f3a2f012682a3b24ed0614e61cb32694271", "subject": "Add example tracing for Amarisoft UE sim", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "6a5b36f0e827a3c21e4c7ae9e0bffdbb72596022", "subject": "ci: update RAN-SA-AERIAL-OAIUE-CN5G", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "de07668b0bb07ac2f542fdced61e6153de7f4bfc", "subject": "Fix potential memory leak in ngap_gNB_handover_request_acknowledge", "gold": "Interfaces", "pred": "RRC"}
+{"hash": "62f2322e5059759b924cf2aa7eb24691dce0f75f", "subject": "nas: add per-PDU TUN state on nr_ue_nas_t", "gold": "NAS", "pred": "NAS"}
+{"hash": "82790053c6603c04af526cda6c5fc58474659300", "subject": "[FHI72] Fix `xran_send_cp_slot()` doc and trailing whitespace", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "b04030a185b2dd81410f8144f1cb92c9cf051162", "subject": "Make interface setup failure non-fatal", "gold": "NAS", "pred": "RRC"}
+{"hash": "4e9e2b39e9171e6c0de806ea38bcc8337107772a", "subject": "Set the correct yang node name for MTU retrieval", "gold": "RF drivers", "pred": "CI/build"}
+{"hash": "8e9ff0805aa3dbacbc5ee6c9272e30d5f153af75", "subject": "NAS 5GMM: reject a non-GUTI 5GS mobile identity instead of asserting", "gold": "NAS", "pred": "NAS"}
+{"hash": "e25075134c1f7742f7f7d24375f3654d21013232", "subject": "Integrate all SA-OAIUE pipeline related files into one", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "66efe925514d96095d64ae5dc9fc173844f34332", "subject": "separate report list from each report as a table of struct instead of a struct of tables", "gold": "MAC", "pred": "MAC"}
+{"hash": "9c1f6a6690c6e1bf6c5612228f4581d5b96e43f8", "subject": "fix(e1ap): allocate flow_Mapping_Information once in mod request", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "cad681e626081e24d9f7cae69e55414b9ca67e36", "subject": "renaming structure for LCID to RB mapping", "gold": "RLC/PDCP/SDAP", "pred": "MAC"}
+{"hash": "c6bb50edb11d6a9af1830767872d3f57fc101d20", "subject": "Add LogAnalysis in all XML files", "gold": "CI/build", "pred": "CI/build"}
+{"hash": "3afda6aea1ac4f2a8c37d906c0bd34ed93126077", "subject": "Add a warning for F release support", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "c8d64f0dd187d945fd7504fd4b6559e15be066f6", "subject": "nr rlc: add an API function to retrieve the occupancy of TX list", "gold": "RLC/PDCP/SDAP", "pred": "RLC/PDCP/SDAP"}
+{"hash": "799934024e5fd406ac44d4d1d324fe3715b6ecb9", "subject": "SRS-based noise calculation using holes", "gold": "PHY", "pred": "PHY"}
+{"hash": "d4b5291c623c546c57777191a47b6d9696a7e1cc", "subject": "Facilitate RU notification initialization", "gold": "RF drivers", "pred": "PHY"}
+{"hash": "018d456a2a8807de4302538a29516fd23ee87d83", "subject": "Add pack/unpack for CONFIG.request Precoding Matrix table", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "8de13fab97e7c2132ddb22451e3d026377f40e7e", "subject": "Simplify code", "gold": "PHY", "pred": "MAC"}
+{"hash": "6b665a851e32af8ca35ac88ff194f230bbf1a351", "subject": "Process PUSCH packets", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "52a0ceac0444101af460926ef08ed0ab8cdace93", "subject": "Add send function pointers to VNF", "gold": "FAPI", "pred": "FAPI"}
+{"hash": "e933f90e5f7aa6d313faffa7f7c6fc3ac04510bd", "subject": "[FHI72] Fix the multi-RU scenario", "gold": "RF drivers", "pred": "RF drivers"}
+{"hash": "04037924e17fddff8d3974d380cc518b3d1d0868", "subject": "UE sends the periodical measurement report", "gold": "RRC", "pred": "MAC"}
+{"hash": "25943513da8a60f95900eee32afa33c06abc240f", "subject": "NAS: return int from the 5GMM and 5GSM header decoders", "gold": "NAS", "pred": "NAS"}
+{"hash": "3efaafa63390ab4db7c96fc61a5b9c87d762c23d", "subject": "Refactor QFI to DRB mapping logic", "gold": "RLC/PDCP/SDAP", "pred": "NAS"}
+{"hash": "9d237cbc998c2967cc5bcf3102f94d50dd924097", "subject": "F1AP lib: read a misc Cause from its own CHOICE member", "gold": "Interfaces", "pred": "Interfaces"}
+{"hash": "b4485ecea2ff0fed61242c449ae61009d910b9df", "subject": "Fix UE context leak in handover failure", "gold": "RRC", "pred": "RRC"}
+{"hash": "55ea5a6127f97c9967c5e9a68beacbf778bbceba", "subject": "Apply MRC detection to PBCH at the UE", "gold": "PHY", "pred": "PHY"}

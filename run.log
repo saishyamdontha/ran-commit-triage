@@ -1,0 +1,23 @@
+train 4716 commits (before 2025-06-01), test 270 commits (30 per component, after)
+keywords       acc 50.4% (95% CI 44.4-56.3), macro-F1 59.4%, no answer 90, on commits with no component keyword: 0.0% (n=90)
+tfidf          acc 70.7% (95% CI 65.6-76.3), macro-F1 71.8%, no answer 0, on commits with no component keyword: 48.9% (n=90)
+  llm_zero: 30/270
+  llm_zero: 60/270
+  llm_zero: 90/270
+  llm_zero: 120/270
+  llm_zero: 150/270
+  llm_zero: 180/270
+  llm_zero: 210/270
+  llm_zero: 240/270
+  llm_zero: 270/270
+llm_zero       acc 55.9% (95% CI 50.0-62.2), macro-F1 55.8%, no answer 20, on commits with no component keyword: 40.0% (n=90), 412 tokens and 0.09 s per commit
+  llm_retrieval: 30/270
+  llm_retrieval: 60/270
+  llm_retrieval: 90/270
+  llm_retrieval: 120/270
+  llm_retrieval: 150/270
+  llm_retrieval: 180/270
+  llm_retrieval: 210/270
+  llm_retrieval: 240/270
+  llm_retrieval: 270/270
+llm_retrieval  acc 70.7% (95% CI 65.2-75.9), macro-F1 70.9%, no answer 0, on commits with no component keyword: 51.1% (n=90), 528 tokens and 0.13 s per commit

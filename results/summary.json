@@ -1,0 +1,94 @@
+{
+ "keywords": {
+  "accuracy": 50.4,
+  "ci95": [
+   44.4,
+   56.3
+  ],
+  "macro_f1": 59.4,
+  "no_answer": 90,
+  "acc_no_keyword_subset": 0.0,
+  "n_no_keyword": 90,
+  "per_component_recall": {
+   "PHY": 40.0,
+   "MAC": 26.7,
+   "RLC/PDCP/SDAP": 70.0,
+   "RRC": 30.0,
+   "NAS": 76.7,
+   "Interfaces": 73.3,
+   "FAPI": 50.0,
+   "RF drivers": 36.7,
+   "CI/build": 50.0
+  }
+ },
+ "tfidf": {
+  "accuracy": 70.7,
+  "ci95": [
+   65.6,
+   76.3
+  ],
+  "macro_f1": 71.8,
+  "no_answer": 0,
+  "acc_no_keyword_subset": 48.9,
+  "n_no_keyword": 90,
+  "per_component_recall": {
+   "PHY": 70.0,
+   "MAC": 63.3,
+   "RLC/PDCP/SDAP": 70.0,
+   "RRC": 60.0,
+   "NAS": 80.0,
+   "Interfaces": 60.0,
+   "FAPI": 86.7,
+   "RF drivers": 56.7,
+   "CI/build": 90.0
+  }
+ },
+ "llm_zero": {
+  "accuracy": 55.9,
+  "ci95": [
+   50.0,
+   62.2
+  ],
+  "macro_f1": 55.8,
+  "no_answer": 20,
+  "acc_no_keyword_subset": 40.0,
+  "n_no_keyword": 90,
+  "per_component_recall": {
+   "PHY": 83.3,
+   "MAC": 60.0,
+   "RLC/PDCP/SDAP": 50.0,
+   "RRC": 70.0,
+   "NAS": 83.3,
+   "Interfaces": 43.3,
+   "FAPI": 56.7,
+   "RF drivers": 3.3,
+   "CI/build": 53.3
+  },
+  "tokens_per_commit": 412,
+  "seconds_per_commit": 0.09
+ },
+ "llm_retrieval": {
+  "accuracy": 70.7,
+  "ci95": [
+   65.2,
+   75.9
+  ],
+  "macro_f1": 70.9,
+  "no_answer": 0,
+  "acc_no_keyword_subset": 51.1,
+  "n_no_keyword": 90,
+  "per_component_recall": {
+   "PHY": 73.3,
+   "MAC": 56.7,
+   "RLC/PDCP/SDAP": 80.0,
+   "RRC": 73.3,
+   "NAS": 83.3,
+   "Interfaces": 76.7,
+   "FAPI": 83.3,
+   "RF drivers": 30.0,
+   "CI/build": 80.0
+  },
+  "tokens_per_commit": 528,
+  "seconds_per_commit": 0.13
+ }
+}
